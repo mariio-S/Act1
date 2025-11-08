@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>JAMstack en 5 minutos</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <h1>JAMstack en 5 minutos</h1>
+        <small><a href="index.html">← Volver</a></small>
+      </div>
+    </header>
+
+    <article class="card">
+      <p>
+        <strong>JAMstack</strong> separa frontend y backend: el contenido se genera de forma estática,
+        se sirve desde una CDN y la lógica dinámica vive en JavaScript o APIs.
+      </p>
+
+      <p>
+        <button class="btn" data-toggle="img1">Mostrar/ocultar imagen</button>
+      </p>
+
+      <div id="img1" class="hidden">
+        <img src="assets/img/post1.svg" alt="Ilustración JAMstack" />
+      </div>
+
+      <p>
+        <button class="btn" data-toggle="mas">Mostrar/ocultar más texto</button>
+      </p>
+
+      <div id="mas" class="hidden">
+        <ul>
+          <li>Rendimiento: sin consultas al servidor en cada visita.</li>
+          <li>Seguridad: menos puntos de ataque.</li>
+          <li>Escalabilidad: distribución por CDN.</li>
+        </ul>
+      </div>
+    </article>
+  </div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>¿Qué es WebAssembly?</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <h1>¿Qué es WebAssembly?</h1>
+        <small><a href="index.html">← Volver</a></small>
+      </div>
+    </header>
+
+    <article class="card">
+      <p>
+        <strong>WebAssembly (Wasm)</strong> permite ejecutar código compilado (por ejemplo, C/C++ o Rust)
+        directamente en el navegador, con un rendimiento cercano al nativo.
+      </p>
+
+      <p>
+        <button class="btn" data-toggle="img1">Mostrar/ocultar imagen</button>
+      </p>
+
+      <div id="img1" class="hidden">
+        <img src="assets/img/post2.svg" alt="Ilustración WebAssembly" />
+      </div>
+
+      <p>
+        <button class="btn" data-toggle="mas">Mostrar/ocultar más texto</button>
+      </p>
+
+      <div id="mas" class="hidden">
+        <ol>
+          <li>Procesamiento pesado (IA, vídeo, compresión).</li>
+          <li>Portar bibliotecas de C/C++ o Rust.</li>
+          <li>Apps multiplataforma con lógica compartida.</li>
+        </ol>
+      </div>
+    </article>
+  </div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
